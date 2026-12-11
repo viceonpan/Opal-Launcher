@@ -6,11 +6,11 @@
 		"mac": "2.2074",
 		"ios": "2.2074"
 	},
-	"id": "tuusuario.mod-launcher",
-	"name": "Mod Launcher",
+	"id": "tenm.opallauncher",
+	"name": "Opal Launcher",
 	"version": "v1.0.0",
-	"developer": "TuUsuario",
-	"description": "Instala y actualiza mods desde un repositorio de GitHub.",
+	"developer": "Tenm12",
+	"description": "Instala y actualiza mods de Opal.",
 	"resources": {
 		"spritesheets": {}
 	},
