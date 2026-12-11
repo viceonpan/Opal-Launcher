@@ -19,7 +19,7 @@
 			"type": "string",
 			"name": "URL del índice",
 			"description": "URL del <cy>index.json</c> del repositorio hub (raw.githubusercontent.com).",
-			"default": "https://raw.githubusercontent.com/TuUsuario/mod-hub/main/index.json"
+			"default": "https://raw.githubusercontent.com/viceonpan/OpalLauncherMod"
 		},
 		"check-on-launch": {
 			"type": "bool",
